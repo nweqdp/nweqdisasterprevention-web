@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2d">
+  <meta name="description" content="A multilingual learning guide for WEQ-DP Realtime Earthquake, NEQ-Disaster Prevention, and US-Disaster Prevention.">
+  <title>NWEQ Disaster Prevention — Software Field Guide</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="skip">Skip to content</a>
+  <div class="topline"><span class="topline-mark"></span><span data-t="topline">INDEPENDENT SOFTWARE · LEARNING GUIDE</span><span class="topline-note" data-t="topnote">Use official alerts for safety decisions</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="NWEQ Disaster Prevention home">
+      <span class="brand-mark"><img src="logo.png" alt=""></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#overview" data-t="navOverview">Overview</a><a href="#neq" data-t="navNeq">NEQ</a><a href="#weq" data-t="navWeq">WEQ-DP</a><a href="#us" data-t="navUs">US DP</a><a href="#safe-use" data-t="navSafety">Safe use</a>
+    </nav>
+    <div class="header-actions"><label class="sr-only" for="language" data-t="languageLabel">Choose language</label><select id="language"><option value="en">English</option><option value="ja">日本語</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="id">Bahasa Indonesia</option></select><button class="icon-button" id="print-page" type="button" data-aria-t="printGuide" aria-label="Print this guide" title="Print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg></button></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-t="heroEyebrow">A FIELD GUIDE FOR LEARNERS &amp; OPERATORS</span></div>
+        <h1 data-t="heroTitle">Know the map.<br><em>Know its limits.</em></h1>
+        <p class="hero-lede" data-t="heroBody">Learn the core workflows in three independent disaster-information tools—and understand when to switch to official sources.</p>
+        <a class="primary-link" href="#overview"><span data-t="explore">Explore the software</span><span class="link-mark" aria-hidden="true">↘</span></a>
+        <div class="hero-meta"><span class="live-dot"></span><span data-t="heroMeta">Five languages · three desktop tools · one safety-first habit</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of three information panels connected to an official-source check">
+        <div class="visual-grid"></div><div class="visual-label label-top" data-t="visualLabel">INFORMATION FLOW</div>
+        <div class="signal-ring ring-one"></div><div class="signal-ring ring-two"></div>
+        <div class="visual-center"><span class="visual-pulse"></span><strong>NWEQ</strong><small data-t="visualCore">LEARN · VERIFY · ACT</small></div>
+        <div class="orbit-card orbit-a"><span class="orbit-icon quake-icon">⌁</span><b>WEQ-DP</b><small data-t="orbitOne">Global earthquakes</small></div>
+        <div class="orbit-card orbit-b"><span class="orbit-icon map-icon">⌖</span><b>NEQ</b><small data-t="orbitTwo">Japan hazard map</small></div>
+        <div class="orbit-card orbit-c"><span class="orbit-icon alert-icon">!</span><b>US DP</b><small data-t="orbitThree">U.S. weather alerts</small></div>
+        <div class="visual-foot"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i></span><span data-t="officialCheck">Official-source check comes first</span></div>
+      </div>
+    </section>
+
+    <section class="safety-banner" role="note"><span class="safety-symbol" aria-hidden="true">!</span><div><strong data-t="bannerTitle">Learning tools, not emergency alert services.</strong><p data-t="bannerBody">These independent apps can be delayed, incomplete, or unavailable. In an emergency, follow your local authorities and official warning channels. Never wait for an app to confirm immediate danger.</p></div><a href="#safe-use" data-t="bannerLink">Read safe-use notes</a></section>
+
+    <section class="section overview-section" id="overview">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-t="overviewKicker">START HERE</span></div><h2 data-t="overviewTitle">Three tools.<br><em>Different jobs.</em></h2></div><p data-t="overviewBody">Pick the app for the region and signal you need. Each product has its own data sources, settings, and limits.</p></div>
+      <div class="tool-summary-grid" id="tool-summaries"></div>
+    </section>
+
+    <section class="section guide-section">
+      <div class="section-heading guide-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-t="guidesKicker">SOFTWARE WALKTHROUGHS</span></div><h2 data-t="guidesTitle">Get oriented.<br><em>Then personalize.</em></h2></div><p data-t="guidesBody">Start with the map, learn the alert details, then set up optional sound or voice features at a quiet time.</p></div>
+      <div class="guide-stack" id="software-guides"></div>
+    </section>
+
+    <section class="safe-section" id="safe-use">
+      <div class="safe-graphic" aria-hidden="true"><div class="safe-circle circle-outer"></div><div class="safe-circle circle-inner"></div><div class="safe-number">01</div><div class="safe-wave wave-a"></div><div class="safe-wave wave-b"></div><span class="safe-caption">CHECK<br>THE SOURCE</span></div>
+      <div class="safe-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-t="safeKicker">SAFETY FIRST</span></div><h2 data-t="safeTitle">A useful screen<br>is only one input.</h2><p data-t="safeIntro">Treat each app as an independent information viewer. It is not a substitute for emergency services, official alerts, or your local response plan.</p>
+        <div class="routine-list" id="safety-routine"></div>
+        <div class="source-links"><span data-t="sourceLabel">Official sources</span><div id="official-links"></div></div>
+      </div>
+    </section>
+    <section class="closing-note"><div class="closing-mark"><img src="logo.png" alt="" aria-hidden="true"></div><p data-t="closing">Preparedness starts before the signal. Learn the interface, rehearse a plan, and check the official source for your area.</p><a href="#top" class="back-top" data-t="backTop">Back to top ↑</a></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="#top">NWEQ <span>DISASTER PREVENTION</span></a><span data-t="footerNote">Independent educational guide · Not affiliated with emergency agencies</span><span class="footer-year">© NWEQ</span></footer>
+</body>
+</html>
