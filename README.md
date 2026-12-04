@@ -8,15 +8,6 @@ A multilingual, static educational site that explains how to use:
 
 Available languages: English, Japanese, Traditional Chinese, Spanish, and Indonesian. The language choice is stored in the visitor's browser. No framework, build step, or server is required.
 
-## Publish with GitHub Pages
-
-1. Copy the contents of this folder into the root of the repository you intend to use for the website.
-2. In that repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, then select the branch and `/ (root)` folder containing `index.html`.
-4. Save the settings and wait for GitHub Pages to publish the site.
-
-GitHub Pages supports a user or organization site from a repository named `<owner>.github.io`, or a project site from a repository using the URL path `/<repository-name>/`. This bundle uses relative asset paths, so it works at either root or project path.
-
 ## Files
 
 - `index.html` — site structure and metadata
